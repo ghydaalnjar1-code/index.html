@@ -2,99 +2,56 @@
 <html lang="ar" dir="rtl">
 <head>
   <meta charset="UTF-8">
-  <title>سيرتي الذاتية</title>
-  <style>
-    /* TODO 1: تنسيق الصفحة والخط */
-    /* TODO 2: رأس بخلقية متدرجة */
-    /* TODO 3: المهارات على شكل وسوم */
-    /* TODO 4: جدول منشق */
-    /* TODO 5: تنسيق الروابط */
-    /* TODO 6: ظل الحاوية */
-    /* TODO 7: صورة دائرية */
-  </style>
+  <title>معرض أعمالي</title>
+  <link rel="stylesheet" href="portfolio.css">
 </head>
 <body>
-  <div class="cv-container">
-    <header class="cv-header">
-      <img src="profile.jpg" alt="صورتي الشخصية" class="profile-img">
-      <h1>غيداء</h1>
-      <p>مطوّر ويب | طالب في جامعة الأقصى</p>
-      <p>
-        البريد الإلكتروني: student@example.com | الهاتف: +970 1789 |
-        <a href="https://github.com">GitHub</a>
-      </p>
-    </header>
 
-    <section>
-      <h2>نبذة عني</h2>
-      <p>طالب شغوف بتطوير الويب، أحب التعلّم وبناء مواقع حديثة. أدرس حالياً في جامعة الأقصى، وأركز على تقنيات الواجهة الأمامية مثل HTML و CSS و JavaScript.</p>
-    </section>
+  <nav class="navbar">
+    <div class="logo">معرض أعمالي</div>
+    <ul class="nav-list">
+      <li><a href="#" class="nav-link">الرئيسية</a></li>
+      <li><a href="#" class="nav-link">المهارات</a></li>
+      <li><a href="#" class="nav-link">المشاريع</a></li>
+      <li><a href="#" class="nav-link">تواصل معي</a></li>
+    </ul>
+  </nav>
 
-    <section>
-      <h2>المهارات</h2>
-      <ul class="skills-list">
-        <li>HTML5</li>
-        <li>CSS3</li>
-        <li>JavaScript</li>
-        <li>Git & GitHub</li>
-        <li>التصميم المتجاوب</li>
-        <li>حل المشكلات</li>
-        <li>Bootstrap</li>
-        <li>VS Code</li>
-      </ul>
-    </section>
+  <header class="hero">
+    <h1 class="hero-title">مرحباً، أنا <span>اسمك هنا</span></h1>
+    <h2 class="hero-subtitle">مطوّر واجهات أمامية</h2>
+    <p class="hero-text">أصمم تجارب ويب جميلة ومتحركة.</p>
+  </header>
 
-    <section>
-      <h2>المؤهلات الدراسية</h2>
-      <table class="education-table">
-        <thead>
-          <tr>
-            <th>الدرجة العلمية</th>
-            <th>المؤسسة</th>
-            <th>السنة</th>
-            <th>الحالة</th>
-          </tr>
-        </thead>
-        <tbody>
-          <tr>
-            <td>بكالوريوس نظم معلومات اداريةل</td>
-            <td>جامعة الأقصى</td>
-            <td>2023 - حتى الآن</td>
-            <td>قيد الدراسة</td>
-          </tr>
-          <tr>
-            <td>شهادة الثانوية العامة</td>
-            <td>المدرسة الثانوية</td>
-            <td>2019 - 2023</td>
-            <td>مكتملة</td>
-          </tr>
-          <tr>
-            <td>دورات عبر الإنترنت</td>
-            <td>freeCodeCamp / Coursera</td>
-            <td>2024</td>
-            <td>مكتملة</td>
-          </tr>
-        </tbody>
-      </table>
-    </section>
+  <section class="skills-section">
+    <h2>مهاراتي</h2>
+    <div class="skills-grid">
+      <div class="skill-card">HTML5</div>
+      <div class="skill-card">CSS3</div>
+      <div class="skill-card">JavaScript</div>
+      <div class="skill-card">Git</div>
+    </div>
+  </section>
 
-    <section>
-      <h2>المشاريع</h2>
-      <ul>
-        <li>معرض أعمال شخصي (Portfolio) - موقع شخصي متجاوب مبني باستخدام HTML و CSS</li>
-        <li>تطبيق آلة حاسبة - آلة حاسبة بسيطة باستخدام JavaScript</li>
-        <li>تطبيق الطقس - يجلب بيانات الطقس من واجهة برمجية (API)</li>
-      </ul>
-    </section>
+  <section class="projects-section">
+    <h2>مشاريعي</h2>
+    <div class="projects-grid">
+      <div class="project-card">
+        <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=600">
+        <div class="project-overlay">
+          <h3>متجر إلكتروني</h3>
+          <a href="#" class="btn">عرض</a>
+        </div>
+      </div>
+      <div class="project-card">
+        <img src="https://images.unsplash.com/photo-1518770660439-4636190af475?w=600">
+        <div class="project-overlay">
+          <h3>تطبيق الطقس</h3>
+          <a href="#" class="btn">عرض</a>
+        </div>
+      </div>
+    </div>
+  </section>
 
-    <section>
-      <h2>تواصل معي</h2>
-      <p>
-        <a href="mailto:student@example.com">راسلني عبر البريد</a> |
-        <a href="https://twitter.com">Twitter</a> |
-        <a href="https://linkedin.com">LinkedIn</a>
-      </p>
-    </section>
-  </div>
 </body>
 </html>
